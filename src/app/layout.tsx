@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 };
 
 const noticeBar = {
-  title: "Beta Launch: Our new e-commerce platform is live! Check it out now.",
+  title: "Beta Launch: Demo is live now!!",
   href: "https://ecommerce.aahrbitx.in",
   terms: [],
 };

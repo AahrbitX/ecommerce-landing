@@ -11,14 +11,14 @@ function HeroSection() {
     <>
       <section
         id="hero-section"
-        className="py-10 md:py-8 lg:py-6 container mx-auto px-4"
+        className="pt-4 pb-10 md:py-8 lg:py-6 container mx-auto px-4"
       >
         <h1 className="relative  mx-auto text-center text-4xl line font-semibold md:text-5xl lg:text-7xl text-balance font-raleway">
           <TextAnimate animation="slideUp" by="word" once>
             A Proper Scaling Solution for Modern Commerce
           </TextAnimate>
         </h1>
-        <p className="text-neutral-500 py-4 text-sm sm:text-md md:text-lg text-center max-w-4xl mx-auto">
+        <p className="text-neutral-500 py-4 text-sm sm:text-md md:text-lg text-center max-w-4xl mx-auto leading-6 sm:leading-8">
           Built for businesses that have outgrown{" "}
           <Link href={"/features#saas-limits"}>SaaS limits</Link> — delivering{" "}
           <Link href={"/features#performance"}>enterprise performance</Link>,{" "}
@@ -46,7 +46,7 @@ function HeroSection() {
       <CurvedLoop
         marqueeText="No ✦ Vendor ✦ Lock-in ✦ Absolute ✦ Freedom ✦"
         speed={1}
-        curveAmount={200}
+        curveAmount={180}
         interactive={false}
       />
     </>
