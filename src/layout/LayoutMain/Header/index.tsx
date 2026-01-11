@@ -9,7 +9,6 @@ import {
   NavbarMenuToggle,
   NavbarMenu,
   NavbarMenuItem,
-  Link,
 } from "@heroui/react";
 import { Icon } from "@iconify/react";
 import {
@@ -18,6 +17,7 @@ import {
   type NoticeBarProps,
 } from "@/components/NoticeBar";
 import { useScrollTrigger } from "@/hooks/useScrollTrigger";
+import Link from "next/link";
 
 type HeaderProps = {
   noticebar: null | NoticeBarProps["item"];
@@ -33,9 +33,9 @@ export function Header({ noticebar }: HeaderProps) {
 
   // Menu items for the controlled navbar
   const menuItems = [
-    { name: "Features", href: "#features" },
-    { name: "Tech Stack", href: "#tech" },
-    { name: "Pricing", href: "#pricing" },
+    { name: "Features", href: "/features" },
+    { name: "Tech Stack", href: "/features#tech" },
+    { name: "Pricing", href: "/pricing" },
   ];
 
   return (
@@ -116,7 +116,6 @@ export function Header({ noticebar }: HeaderProps) {
                 className="w-full text-lg py-2"
                 color="foreground"
                 href={item.href}
-                size="lg"
                 onClick={() => setIsMenuOpen(false)} // Close menu on click
               >
                 {item.name}
