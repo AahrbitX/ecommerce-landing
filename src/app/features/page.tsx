@@ -1,4 +1,6 @@
 import { CTA } from "@/components/ui/CTA";
+import FeatureHeader from "@/components/Features/FeatureHeader";
+import { FeatureArchitecture } from "@/components/Features/FeatureArchitecture";
 
 const CTAObj = {
   title: "Need custom features tailored to your business?",
@@ -11,6 +13,8 @@ const CTAObj = {
 function FeaturesPage() {
   return (
     <main className="container mx-auto pt-28">
+      <FeatureHeader />
+      <FeatureArchitecture />
       <CTA {...CTAObj} />
     </main>
   );

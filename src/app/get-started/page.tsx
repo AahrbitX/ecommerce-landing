@@ -1,8 +1,8 @@
 "use client";
 
+import { Suspense } from "react";
 import { ProjectPresets } from "@/components/GetStarted/ProjectPresets";
 import { BookingInterface } from "@/components/GetStarted/BookInterface";
-import { Suspense } from "react";
 import { GetStartedProvider } from "@/components/GetStarted/context";
 import { TextAnimate } from "@/components/ui/TextAnimate";
 

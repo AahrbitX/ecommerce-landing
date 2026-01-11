@@ -40,7 +40,7 @@ export function Header({ noticebar }: HeaderProps) {
 
   return (
     <div
-      className="fixed top-0 right-0 left-0 z-40 w-full transition-transform duration-300 ease-in-out"
+      className="fixed top-0 right-0 left-0  w-full transition-transform duration-300 ease-in-out z-1000"
       style={{
         transform: trigger
           ? `translateY(-${noticebarHeight}px)`
