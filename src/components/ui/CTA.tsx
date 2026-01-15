@@ -22,7 +22,7 @@ export const CTA = ({
   return (
     <div
       className={cn(
-        "mt-12 p-8 rounded-3xl bg-default-50 flex flex-col md:flex-row items-center justify-between gap-6 my-4",
+        "mt-12 p-8 rounded-3xl bg-default-100 flex flex-col md:flex-row items-center justify-between gap-6 my-4",
         className
       )}
     >

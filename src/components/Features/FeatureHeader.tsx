@@ -5,7 +5,7 @@ function FeatureHeader() {
     <div>
       <h1 className="relative  mx-auto text-center text-4xl line font-semibold md:text-5xl lg:text-7xl text-balance font-raleway">
         <TextAnimate animation="slideUp" by="word" once>
-          The All-in-One Ecommerce Stack that covers Everything
+          The Modern Tech Stack for Today&apos;s Ecommerce
         </TextAnimate>
       </h1>
     </div>

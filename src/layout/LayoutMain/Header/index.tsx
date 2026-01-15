@@ -109,7 +109,14 @@ export function Header({ noticebar }: HeaderProps) {
           </NavbarItem>
         </NavbarContent>
 
-        <NavbarMenu className="pt-6">
+        <NavbarMenu
+          className="pt-6 z-1000 transition-transform duration-300 ease-in-out "
+          style={{
+            transform: trigger
+              ? `translateY(-${noticebarHeight}px)`
+              : "translateY(0)",
+          }}
+        >
           {menuItems.map((item, index) => (
             <NavbarMenuItem key={`${item}-${index}`}>
               <Link
