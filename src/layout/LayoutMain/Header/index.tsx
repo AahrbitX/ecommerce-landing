@@ -54,7 +54,7 @@ export function Header({ noticebar }: HeaderProps) {
       <Navbar
         isMenuOpen={isMenuOpen}
         onMenuOpenChange={setIsMenuOpen}
-        className="bg-background/70 backdrop-blur-md"
+        className="bg-background/70 "
         classNames={{
           wrapper: "max-w-8xl justify-between px-4 sm:px-6",
         }}

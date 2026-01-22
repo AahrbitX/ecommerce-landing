@@ -14,9 +14,9 @@ export type ServiceType =
   | "new"
   | "migration"
   | "apps"
-  | "audit"
   | "vps"
-  | "logistics"
+  | "consult"
+  | "seo"
   | null;
 
 interface GetStartedContextProps {
@@ -25,7 +25,7 @@ interface GetStartedContextProps {
 }
 
 const GetStartedContext = createContext<GetStartedContextProps | undefined>(
-  undefined
+  undefined,
 );
 
 export function GetStartedProvider({ children }: { children: ReactNode }) {

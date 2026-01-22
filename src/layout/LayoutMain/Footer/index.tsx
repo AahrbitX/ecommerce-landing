@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { Icon } from "@iconify/react";
 import { Button, Input, Divider } from "@heroui/react";
+import Image from "next/image";
 
 export default function SiteFooter() {
   const currentYear = new Date().getFullYear();
@@ -18,15 +19,13 @@ export default function SiteFooter() {
       { name: "Razorpay", href: "https://razorpay.com" },
     ],
     Company: [
-      { name: "About Us", href: "/about-us" },
+      { name: "About Us", href: "https://aahrbitx.in/about" },
       { name: "Privacy Policy", href: "/docs/privacy-policy" },
       { name: "Terms of Service", href: "/docs/terms-of-services" },
     ],
     Support: [
       { name: "Documentation", href: "/docs" },
       { name: "Priority Helpdesk", href: "/features#helpdesk" },
-      { name: "Migration Guide", href: "/docs/migration" },
-      { name: "System Status", href: "/status" },
     ],
   };
 
@@ -38,10 +37,11 @@ export default function SiteFooter() {
           <div className="md:col-span-4 flex flex-col gap-6">
             <div className="flex items-center gap-2">
               <div className="w-10 h-10 bg-black rounded-xl flex items-center justify-center">
-                <Icon
-                  icon="solar:crown-minimalistic-bold"
-                  className="text-white"
-                  width="24"
+                <Image
+                  src={"/aahrbitx-icon.png"}
+                  height={30}
+                  width={30}
+                  alt="logo"
                 />
               </div>
               <span className="text-2xl font-semibold font-raleway">
@@ -53,7 +53,14 @@ export default function SiteFooter() {
               generation of global brands. No revenue cuts, just pure ownership.
             </p>
             <div className="flex gap-4">
-              <Button isIconOnly variant="flat" radius="full" size="sm">
+              <Button
+                as={Link}
+                isIconOnly
+                variant="flat"
+                radius="full"
+                size="sm"
+                href="https://aahrbitx.in"
+              >
                 <Icon icon="solar:share-circle-linear" width={20} />
               </Button>
               <Button isIconOnly variant="flat" radius="full" size="sm">
@@ -94,7 +101,7 @@ export default function SiteFooter() {
               Stay Updated
             </h4>
             <p className="text-xs text-default-400">
-              Get the latest on Ecommerce Updates.
+              Get the latest on our Ecommerce Updates.
             </p>
             <div className="flex flex-col gap-2">
               <Input

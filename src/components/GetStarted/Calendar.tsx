@@ -45,9 +45,9 @@ export default function AvailabilityMap() {
   }, []);
 
   return (
-    <Card className="w-full bg-white rounded-[2.5rem] border border-default-100 p-8 shadow-sm">
+    <Card className="w-full bg-white rounded-[2.5rem] border border-default-100 px-2 py-6 md:px-8 md:py-8 shadow-sm">
       {/* Header with Dynamic Date Info */}
-      <CardHeader className="flex justify-between items-end mb-4">
+      <CardHeader className="flex flex-wrap flex-col md:flex-row justify-between items-center mb-4 text-center md:text-start">
         <div>
           <p className="text-primary font-bold text-tiny tracking-[0.2em] uppercase mb-1">
             Live Availability
@@ -83,7 +83,7 @@ export default function AvailabilityMap() {
               <span
                 className={cn(
                   "font-semibold text-xs uppercase tracking-widest",
-                  date.isToday ? "text-primary" : "text-black"
+                  date.isToday ? "text-primary" : "text-black",
                 )}
               >
                 {date.dayName}
@@ -104,7 +104,7 @@ export default function AvailabilityMap() {
                     "h-10 rounded-xl transition-all duration-500 border relative group/slot",
                     isBooked
                       ? "bg-default-100 border-transparent opacity-30 grayscale"
-                      : "bg-primary/5 border-primary/10 hover:bg-primary hover:border-transparent cursor-pointer"
+                      : "bg-primary/5 border-primary/10 hover:bg-primary hover:border-transparent cursor-pointer",
                   )}
                 >
                   {!isBooked && (
@@ -122,8 +122,8 @@ export default function AvailabilityMap() {
       </CardBody>
 
       {/* Footer Legend */}
-      <CardFooter className="mt-4 pt-4 border-t border-default-50 flex items-center justify-center gap-8">
-        <div className="flex items-center gap-2">
+      <CardFooter className="mt-4 pt-4 border-t border-default-50 flex items-center justify-center gap-2 md:gap-8">
+        <div className="flex items-center gap-2 justify-center">
           <div className="w-2 h-2 rounded-full bg-primary" />
           <span className="text-[10px] font-bold text-default-400 uppercase tracking-widest">
             Available Slot

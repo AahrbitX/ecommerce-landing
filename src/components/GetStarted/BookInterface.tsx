@@ -27,14 +27,6 @@ export function BookingInterface() {
             variant="bordered"
           />
         );
-      case "audit":
-        return (
-          <Input
-            label="Store URL for Audit"
-            placeholder="https://yourstore.com"
-            variant="bordered"
-          />
-        );
       case "vps":
         return (
           <Select
@@ -46,14 +38,6 @@ export function BookingInterface() {
             <SelectItem key="med">100k - 500k / mo</SelectItem>
             <SelectItem key="high">500k+ / mo</SelectItem>
           </Select>
-        );
-      case "logistics":
-        return (
-          <Input
-            label="Current WMS/ERP"
-            placeholder="e.g. NetSuite, Increff, Unicommerce..."
-            variant="bordered"
-          />
         );
       case "apps":
         return (
@@ -76,17 +60,17 @@ export function BookingInterface() {
   };
 
   return (
-    <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 py-6">
+    <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 py-6 items-start px-4">
       {/* Left: Information & Calendar */}
-      <div className="space-y-6">
-        <h2 className="text-4xl font-semibold font-raleway text-black tracking-tight">
+      <div className="space-y-6 md:px-6">
+        <h2 className="text-4xl font-semibold font-raleway text-black tracking-tight text-center md:text-start">
           Book Your Strategy Session
         </h2>
         <p className="text-default-500 leading-relaxed max-w-lg">
           {selectedService
             ? `Let's discuss your ${selectedService.replace(
                 "_",
-                " "
+                " ",
               )} requirements. Pick a free slot from our live availability map.`
             : "Pick a time that works for you. We'll use this 30-minute call to audit your current stack and map out your migration path."}
         </p>
@@ -95,9 +79,9 @@ export function BookingInterface() {
       </div>
 
       {/* Right: Lead Qualification Form */}
-      <Card className="bg-white p-4 md:p-8 rounded-[2.5rem] border border-default-100 shadow-sm">
+      <Card className="bg-white px-2 py-4 md:px-8 md:py-8 rounded-[2.5rem] border border-default-100 shadow-sm">
         <CardHeader className="flex flex-col items-start px-4">
-          <p className="text-tiny font-bold text-primary uppercase tracking-widest mb-1">
+          <p className="text-tiny font-bold text-primary uppercase tracking-widest mb-1 text-center">
             {selectedService ? selectedService : "General"} Inquiry
           </p>
           <h3 className="text-2xl font-raleway font-semibold text-black">
@@ -126,19 +110,15 @@ export function BookingInterface() {
           <Textarea
             label="Tell us about your bottlenecks"
             placeholder={
-              selectedService === "audit"
-                ? "Which specific pages or flows are performing poorly?"
-                : "e.g. Slow checkout, high fees, manual processes..."
+              selectedService === "seo"
+                ? "What are the difficulties you face with marketting the products"
+                : "e.g. No proper indexing, poor structure etc"
             }
             variant="bordered"
             minRows={4}
           />
 
-          <Button
-            color="primary"
-            className="w-full h-14 font-bold text-lg rounded-2xl shadow-lg shadow-primary/20"
-            isDisabled={!selectedService}
-          >
+          <Button color="primary" size="lg" isDisabled={!selectedService}>
             {selectedService
               ? `Request ${
                   selectedService.charAt(0).toUpperCase() +
@@ -148,7 +128,7 @@ export function BookingInterface() {
           </Button>
 
           <p className="text-center text-tiny text-default-400">
-            Next step: We will send a Google Meet invite to your email.
+            Next step: We will contact you via the given e-mail.
           </p>
         </CardBody>
       </Card>

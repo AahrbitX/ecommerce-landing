@@ -13,20 +13,20 @@ const requirements: { label: string; value: ServiceType; icon: string }[] = [
     icon: "solar:transfer-horizontal-linear",
   },
   {
-    label: "Custom App Dev",
+    label: "Custom Store Dev",
     value: "apps",
     icon: "icon-park-outline:application",
   },
-  {
-    label: "Performance Audit",
-    value: "audit",
-    icon: "solar:chart-square-linear",
-  },
   { label: "Dedicated VPS", value: "vps", icon: "solar:server-square-linear" },
   {
-    label: "Logistics Automation",
-    value: "logistics",
+    label: "SEO & Search Indexing",
+    value: "seo",
     icon: "solar:delivery-linear",
+  },
+  {
+    label: "Ecommerce Consultation",
+    value: "consult",
+    icon: "carbon:ibm-consulting-advantage-assistant",
   },
 ];
 
@@ -49,7 +49,7 @@ export function ProjectPresets() {
               "border-2 transition-all duration-300",
               selectedService === item.value
                 ? "border-primary bg-primary/5 ring-4 ring-primary/10"
-                : "border-default-100 bg-white"
+                : "border-default-100 bg-white",
             )}
           >
             <CardBody className="flex flex-col items-center justify-center p-6 gap-3 text-center">
@@ -59,7 +59,7 @@ export function ProjectPresets() {
                 className={cn(
                   selectedService === item.value
                     ? "text-primary"
-                    : "text-default-400"
+                    : "text-default-400",
                 )}
               />
               <span
@@ -67,7 +67,7 @@ export function ProjectPresets() {
                   "text-xs font-bold leading-tight",
                   selectedService === item.value
                     ? "text-primary"
-                    : "text-default-600"
+                    : "text-default-600",
                 )}
               >
                 {item.label}
