@@ -30,9 +30,9 @@ export default function SiteFooter() {
   };
 
   return (
-    <footer className="w-full bg-white pt-24 pb-12 px-4 border-t border-default-100">
-      <div className="max-w-7xl mx-auto">
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-12 mb-16">
+    <footer className="w-full bg-white pt-10 pb-0 border-t border-default-100">
+      <div className="max-w-7xl mx-auto px-4">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-12 mb-8">
           {/* Brand Column */}
           <div className="md:col-span-4 flex flex-col gap-6">
             <div className="flex items-center gap-2">
@@ -119,7 +119,7 @@ export default function SiteFooter() {
 
         <Divider className="opacity-50" />
 
-        <div className="mt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-default-400">
+        <div className="mt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-default-400 mb-8">
           <p>© {currentYear} AahrbitX°. All rights reserved.</p>
           <div className="flex gap-6">
             <span className="flex items-center gap-1">

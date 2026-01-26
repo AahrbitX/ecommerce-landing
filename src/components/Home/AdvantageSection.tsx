@@ -32,7 +32,7 @@ const advantages = [
 
 export default function AdvantageSection() {
   return (
-    <section className="w-full bg-white py-16 px-4 sm:px-6 lg:px-8  sm:border-default-100 sm:border-1 mx-auto max-w-7xl rounded-2xl sm:shadow-lg">
+    <section className="w-full bg-white py-16 px-6 mx-auto max-w-7xl">
       <div className="max-w-7xl mx-auto">
         {/* Top Header Row */}
         <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-8 mb-18">
@@ -67,7 +67,7 @@ export default function AdvantageSection() {
                 className={cn(
                   "w-14 h-14 rounded-2xl flex items-center justify-center mb-6 transition-transform group-hover:scale-110 group-hover:rotate-3",
                   item.bg,
-                  item.color
+                  item.color,
                 )}
               >
                 <Icon icon={item.icon} width="32" height="32" />

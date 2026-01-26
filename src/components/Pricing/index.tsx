@@ -27,7 +27,7 @@ const plans: Plan[] = [
     tier: "gold",
     title: "Gold Business",
     badge: "Managed Dedicated",
-    price: "₹3,499",
+    price: "₹4,999",
     setupFee: "Custom based on addons",
     cta: "Start Scaling",
     tagline: "Reliable infrastructure for growing businesses",
@@ -52,7 +52,7 @@ const plans: Plan[] = [
       second: "#38BDF8", // Sky Blue (For that high-tech shimmer)
     },
     badge: "Priority & Custom",
-    price: "₹4,999",
+    price: "₹7,999",
     setupFee: "Custom based on addons",
     cta: "Go Enterprise",
     tagline: "High-performance commerce with custom logic",
@@ -99,7 +99,7 @@ function PricingCard({ plan }: { plan: Plan }) {
           "relative overflow-hidden rounded-[28px] border-none shadow-2xl",
           isPlatinum
             ? "bg-gradient-to-br from-slate-950 via-slate-900 to-slate-800 text-white"
-            : "bg-gradient-to-br from-amber-300 via-amber-200 to-amber-100 text-black"
+            : "bg-gradient-to-br from-amber-200 via-amber-300 to-amber-500 text-black",
         )}
       >
         <CardHeader className="p-8 flex flex-col gap-6">
@@ -111,7 +111,7 @@ function PricingCard({ plan }: { plan: Plan }) {
                 "h-6 px-3 text-[10px] font-bold uppercase tracking-widest",
                 isPlatinum
                   ? "bg-white/15 text-white"
-                  : "bg-black/10 text-black/80"
+                  : "bg-black/10 text-black/80",
               )}
             >
               {plan.badge}
@@ -121,7 +121,7 @@ function PricingCard({ plan }: { plan: Plan }) {
               icon={isPlatinum ? "solar:crown-bold" : "solar:shield-check-bold"}
               className={cn(
                 "size-7",
-                isPlatinum ? "text-indigo-400" : "text-amber-600"
+                isPlatinum ? "text-indigo-400" : "text-amber-600",
               )}
             />
           </header>
@@ -142,7 +142,7 @@ function PricingCard({ plan }: { plan: Plan }) {
             <p
               className={cn(
                 "text-sm font-medium",
-                isPlatinum ? "text-white/60" : "text-black/60"
+                isPlatinum ? "text-white/60" : "text-black/60",
               )}
             >
               {plan.tagline}
@@ -183,7 +183,7 @@ function PricingCard({ plan }: { plan: Plan }) {
                 <span
                   className={cn(
                     "text-xs font-semibold",
-                    isPlatinum ? "text-white/60" : "text-black/50"
+                    isPlatinum ? "text-white/60" : "text-black/50",
                   )}
                 >
                   / month · excl. GST
@@ -191,7 +191,7 @@ function PricingCard({ plan }: { plan: Plan }) {
                 <span
                   className={cn(
                     "text-[10px] uppercase tracking-widest font-bold",
-                    isPlatinum ? "text-white/50" : "text-black/40"
+                    isPlatinum ? "text-white/50" : "text-black/40",
                   )}
                 >
                   platform fee
@@ -205,7 +205,7 @@ function PricingCard({ plan }: { plan: Plan }) {
                   "rounded-full px-8 py-6 font-bold",
                   isPlatinum
                     ? "border-white/30 text-white hover:bg-white/10"
-                    : "border-black/30 text-black hover:bg-black/5"
+                    : "border-black/30 text-black hover:bg-black/5",
                 )}
                 endContent={
                   <Icon
@@ -222,7 +222,7 @@ function PricingCard({ plan }: { plan: Plan }) {
             <p
               className={cn(
                 "text-xs font-medium",
-                isPlatinum ? "text-white/60" : "text-black/60"
+                isPlatinum ? "text-white/60" : "text-black/60",
               )}
             >
               One-time setup fee:{" "}
@@ -249,7 +249,7 @@ function Highlight({
         icon="solar:check-circle-bold"
         className={cn(
           "size-5",
-          isPlatinum ? "text-indigo-400" : "text-amber-600"
+          isPlatinum ? "text-indigo-400" : "text-amber-600",
         )}
       />
       <span className="font-semibold">{text}</span>
@@ -265,7 +265,7 @@ function Feature({ text, isPlatinum }: { text: string; isPlatinum: boolean }) {
         icon="solar:minus-circle-linear"
         className={cn(
           "size-4 mt-0.5",
-          isPlatinum ? "text-white/50" : "text-black/40"
+          isPlatinum ? "text-white/50" : "text-black/40",
         )}
       />
       <span className={isPlatinum ? "text-white/80" : "text-black/70"}>

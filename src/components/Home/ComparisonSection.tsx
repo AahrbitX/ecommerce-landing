@@ -16,7 +16,7 @@ const features = [
   },
   {
     name: "Page Load Speed",
-    aahrbit: "Sub-300ms (Next.js Edge)",
+    aahrbit: "Sub-300ms (Graphql)",
     shopify: "Varies (Theme Dependent)",
     woo: "Slow (DB Intensive)",
   },
@@ -48,7 +48,7 @@ const CTAObj = {
 export default function ComparisonSection() {
   const router = useRouter();
   return (
-    <section className="w-full bg-white py-14 px-4 sm:px-6 lg:px-8">
+    <section className="w-full bg-white py-8 px-4 sm:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-16">
           <p className="text-tiny font-bold tracking-[0.3em] text-primary uppercase mb-3">
@@ -59,7 +59,7 @@ export default function ComparisonSection() {
           </h2>
         </div>
 
-        <div className="overflow-x-auto">
+        <div className="overflow-x-auto mb-6">
           <table className="w-full text-left border-collapse">
             <thead>
               <tr className="border-b border-default-100">
